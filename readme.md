@@ -41,9 +41,9 @@ Hi, I'm Ziheng — a Machine Learning Engineer at ExaWizards, building scalable 
 ## [Wakatime Stats](https://wakatime.com/@Zoooooone)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-793%20hrs%2027%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-793%20hrs%2048%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-271%20hrs%2053%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-272%20hrs%2015%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -70,39 +70,38 @@ Sunday                   201 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 3 hrs 56 mins       ████████████░░░░░░░░░░░░░   46.20 % 
-Other                    2 hrs 16 mins       ███████░░░░░░░░░░░░░░░░░░   26.74 % 
-Python                   1 hr 52 mins        █████░░░░░░░░░░░░░░░░░░░░   21.97 % 
-Text                     14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.77 % 
-JSON                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.48 % 
+Markdown                 2 hrs 38 mins       ███████████████░░░░░░░░░░   60.03 % 
+Python                   47 mins             █████░░░░░░░░░░░░░░░░░░░░   18.18 % 
+Other                    35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.55 % 
+Text                     13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
+HTML                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.45 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 28 mins (99.29%)
+⏱ AI Coding Time: 4 hrs 21 mins (99.44%)
 
-✍️ 2,657 lines written by AI, 1 lines written by hand (99.96% AI-written)
+✍️ 2,513 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 9,105,624 Input Tokens, 1,726,173 Output Tokens
+🔤 6,180,455 Input Tokens, 925,741 Output Tokens
 
-💵 $93.16 Estimated AI Cost This Week
+💵 $46.21 Estimated AI Cost This Week
 
-🧠 17 AI Sessions, 226 AI Prompts
+🧠 16 AI Sessions, 127 AI Prompts
 
-Sonnet                   2,632 lines         ████████████████████████░   95.88 % 
-Opus                     113 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   04.12 % 
+Sonnet                   2,604 lines         █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.96% of written lines came from AI
-📄 Detailed Prompter — average 1,293 characters per prompt
-🔁 Iterative Prompter — average 13 prompts per session
-🚀 High AI Trust — 0.04% of changed lines were hand-edited
+🤖 AI-Driven — 100.0% of written lines came from AI
+📄 Detailed Prompter — average 1,360 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🚀 High AI Trust — 7.66% of changed lines were hand-edited
 ```
 
 
- Last Updated on 21/12/2026 05:09:20 UTC
+ Last Updated on 22/12/2026 05:08:25 UTC
 <!--END_SECTION:waka-->
 
 ## Personal Links
