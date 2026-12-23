@@ -43,7 +43,7 @@ Hi, I'm Ziheng — a Machine Learning Engineer at ExaWizards, building scalable 
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-793%20hrs%2048%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-272%20hrs%2015%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-272%20hrs%2018%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -70,38 +70,38 @@ Sunday                   201 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 2 hrs 38 mins       ███████████████░░░░░░░░░░   60.03 % 
-Python                   47 mins             █████░░░░░░░░░░░░░░░░░░░░   18.18 % 
-Other                    35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.55 % 
-Text                     13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
-HTML                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.45 % 
+Markdown                 1 hr                ███████████░░░░░░░░░░░░░░   45.09 % 
+Python                   41 mins             ████████░░░░░░░░░░░░░░░░░   31.12 % 
+Other                    17 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.88 % 
+HTML                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.82 % 
+Text                     5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.48 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 21 mins (99.44%)
+⏱ AI Coding Time: 2 hrs 12 mins (98.91%)
 
-✍️ 2,513 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 1,358 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 6,180,455 Input Tokens, 925,741 Output Tokens
+🔤 3,829,998 Input Tokens, 463,911 Output Tokens
 
-💵 $46.21 Estimated AI Cost This Week
+💵 $26.75 Estimated AI Cost This Week
 
-🧠 16 AI Sessions, 127 AI Prompts
+🧠 12 AI Sessions, 79 AI Prompts
 
-Sonnet                   2,604 lines         █████████████████████████   100.00 % 
+Sonnet                   1,374 lines         █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,360 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 7.66% of changed lines were hand-edited
+📄 Detailed Prompter — average 1,392 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 13.58% of changed lines were hand-edited
 ```
 
 
- Last Updated on 22/12/2026 05:08:25 UTC
+ Last Updated on 23/12/2026 05:08:36 UTC
 <!--END_SECTION:waka-->
 
 ## Personal Links
