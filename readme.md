@@ -45,63 +45,8 @@ Hi, I'm Ziheng — a Machine Learning Engineer at ExaWizards, building scalable 
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-277%20hrs%2040%20mins-blue?style=flat)
 
-**I'm a Night 🦉** 
 
-```text
-🌞 Morning                109 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.64 % 
-🌆 Daytime                356 commits         ██████░░░░░░░░░░░░░░░░░░░   24.95 % 
-🌃 Evening                578 commits         ██████████░░░░░░░░░░░░░░░   40.50 % 
-🌙 Night                  384 commits         ███████░░░░░░░░░░░░░░░░░░   26.91 % 
-```
-📅 **I'm Most Productive on Monday** 
-
-```text
-Monday                   243 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.03 % 
-Tuesday                  226 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.84 % 
-Wednesday                216 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.14 % 
-Thursday                 167 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.70 % 
-Friday                   160 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.21 % 
-Saturday                 214 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.00 % 
-Sunday                   201 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.09 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-Other                    3 hrs 22 mins       ███████████████░░░░░░░░░░   58.42 % 
-Markdown                 1 hr 32 mins        ███████░░░░░░░░░░░░░░░░░░   26.65 % 
-HTML                     21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.05 % 
-Text                     17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.02 % 
-Python                   13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 5 hrs 47 mins (100.0%)
-
-✍️ 1,215 lines written by AI, 0 lines written by hand (100.0% AI-written)
-
-🔤 5,075,051 Input Tokens, 853,512 Output Tokens
-
-💵 $63.63 Estimated AI Cost This Week
-
-🧠 14 AI Sessions, 150 AI Prompts
-
-Sonnet                   802 lines           ████████████████░░░░░░░░░   64.94 % 
-Opus                     433 lines           █████████░░░░░░░░░░░░░░░░   35.06 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 1,513 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
-🚀 High AI Trust — 14.99% of changed lines were hand-edited
-```
-
-
- Last Updated on 28/12/2026 05:09:21 UTC
+ Last Updated on 29/12/2026 05:12:04 UTC
 <!--END_SECTION:waka-->
 
 ## Personal Links
