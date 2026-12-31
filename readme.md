@@ -70,39 +70,39 @@ Sunday                   201 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    4 hrs               ████████████████░░░░░░░░░   64.37 % 
-Markdown                 1 hr 27 mins        ██████░░░░░░░░░░░░░░░░░░░   23.52 % 
-Text                     17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.66 % 
-HTML                     14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.89 % 
-Python                   13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.56 % 
+Other                    3 hrs 43 mins       ████████████████░░░░░░░░░   65.95 % 
+Markdown                 1 hr 27 mins        ██████░░░░░░░░░░░░░░░░░░░   25.92 % 
+HTML                     14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.18 % 
+Python                   12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.69 % 
+Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 14 mins (100.0%)
+⏱ AI Coding Time: 5 hrs 39 mins (100.0%)
 
-✍️ 638 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 588 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 5,302,467 Input Tokens, 853,574 Output Tokens
+🔤 4,547,837 Input Tokens, 716,469 Output Tokens
 
-💵 $64.98 Estimated AI Cost This Week
+💵 $55.88 Estimated AI Cost This Week
 
-🧠 15 AI Sessions, 171 AI Prompts
+🧠 13 AI Sessions, 161 AI Prompts
 
-Opus                     433 lines           █████████████████░░░░░░░░   67.13 % 
-Sonnet                   212 lines           ████████░░░░░░░░░░░░░░░░░   32.87 % 
+Opus                     410 lines           █████████████████░░░░░░░░   68.91 % 
+Sonnet                   185 lines           ████████░░░░░░░░░░░░░░░░░   31.09 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,340 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
+📄 Detailed Prompter — average 1,224 characters per prompt
+🔁 Iterative Prompter — average 12 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 30/12/2026 05:08:29 UTC
+ Last Updated on 31/12/2026 05:08:33 UTC
 <!--END_SECTION:waka-->
 
 ## Personal Links
