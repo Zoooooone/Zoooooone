@@ -70,39 +70,38 @@ Sunday                   201 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    3 hrs 43 mins       ████████████████░░░░░░░░░   65.95 % 
-Markdown                 1 hr 27 mins        ██████░░░░░░░░░░░░░░░░░░░   25.92 % 
-HTML                     14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.18 % 
-Python                   12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.69 % 
-Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
+Other                    2 hrs 46 mins       █████████████████░░░░░░░░   66.23 % 
+Markdown                 1 hr 17 mins        ████████░░░░░░░░░░░░░░░░░   30.79 % 
+Python                   6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.64 % 
+Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 39 mins (100.0%)
+⏱ AI Coding Time: 4 hrs 12 mins (100.0%)
 
-✍️ 588 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 409 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 4,547,837 Input Tokens, 716,469 Output Tokens
+🔤 3,295,554 Input Tokens, 458,783 Output Tokens
 
-💵 $55.88 Estimated AI Cost This Week
+💵 $37.70 Estimated AI Cost This Week
 
-🧠 13 AI Sessions, 161 AI Prompts
+🧠 10 AI Sessions, 144 AI Prompts
 
-Opus                     410 lines           █████████████████░░░░░░░░   68.91 % 
-Sonnet                   185 lines           ████████░░░░░░░░░░░░░░░░░   31.09 % 
+Opus                     410 lines           █████████████████████████   98.56 % 
+Sonnet                   6 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,224 characters per prompt
-🔁 Iterative Prompter — average 12 prompts per session
+📄 Detailed Prompter — average 1,132 characters per prompt
+🔁 Iterative Prompter — average 14 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 31/12/2026 05:08:33 UTC
+ Last Updated on 01/01/2027 05:08:18 UTC
 <!--END_SECTION:waka-->
 
 ## Personal Links
